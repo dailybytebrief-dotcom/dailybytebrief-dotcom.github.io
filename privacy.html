@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy – Daily Byte Brief Uploader</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<p class="tag"><a href="./">Daily Byte Brief</a></p>
+<h1>Privacy Policy</h1>
+<p class="tag">Daily Byte Brief Uploader · Last updated: 16 December 2026</p>
+
+<p>Daily Byte Brief Uploader ("the app") is a private tool run by the owner of the YouTube channel <a href="https://www.youtube.com/@DailyByteBrief">Daily Byte Brief</a>. It uploads the channel's own videos. This policy explains what the app does with Google and YouTube data.</p>
+
+<h2>Who uses the app</h2>
+<p>Only the channel owner. The app connects to one Google account, the owner's, and one YouTube channel, Daily Byte Brief. It is not offered to the public and nobody else can sign in to it.</p>
+
+<h2>What Google data the app accesses</h2>
+<p>The app uses the YouTube API Services and asks for the Google OAuth scope <code>https://www.googleapis.com/auth/youtube</code> (manage your YouTube account). It uses this access only to:</p>
+<ul>
+<li>upload a new video to the owner's Daily Byte Brief channel, with its title, description, tags, category, language and privacy setting;</li>
+<li>read the channel's ID, name and the titles of its latest uploads, so the app does not make a video about the same story twice.</li>
+</ul>
+<p>The app does not read, change or delete any other videos, comments, playlists, subscriptions, messages or account settings, and does not access any other Google service.</p>
+
+<h2>How data is stored</h2>
+<p>The app stores one OAuth refresh token so it can upload without asking the owner to sign in every day. The token is kept as an encrypted secret in the owner's private GitHub repository (GitHub Actions secrets) and is never written to logs. Short-lived access tokens exist only in memory while a video is uploading. The channel titles read from YouTube are used only during that run and are not saved.</p>
+<p>The app collects no data about viewers, subscribers or any other person, uses no cookies or analytics, and has no database.</p>
+
+<h2>Sharing</h2>
+<p>Google and YouTube data is not sold, shared with third parties, used for advertising, or used to train AI models. Data is sent only to Google/YouTube itself (to upload the video). The app's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Revoking access and deleting data</h2>
+<p>The owner can remove the app's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> or through the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. Deleting the GitHub secret deletes the stored token. Uploaded videos can be deleted in YouTube Studio.</p>
+
+<h2>YouTube and Google</h2>
+<p>By using this app you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: use the contact details on the <a href="https://www.youtube.com/@DailyByteBrief/about">Daily Byte Brief channel page</a>.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new date.</p>
+<footer><a href="./">Home</a> · <a href="terms.html">Terms of Service</a></footer>
+</main></body></html>
